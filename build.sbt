@@ -40,7 +40,7 @@ inThisBuild(
   )
 )
 
-val zioVersion    = "2.1.27"
+val zioVersion    = "2.1.28"
 val zioAwsVersion = "7.54.11.1"
 
 lazy val root = project
