@@ -8,18 +8,18 @@ pull_request_rules:
     conditions:
       - base=master
       - author=scala-steward
-      - "status-success=ci/circleci: lint"
-      - "status-success=ci/circleci: test213"
-      - "status-success=ci/circleci: test3"
+      - "check-success=ci/circleci: lint"
+      - "check-success=ci/circleci: test213"
+      - "check-success=ci/circleci: test3"
     actions:
       merge:
         method: squash
   - name: Automatic merge on approval
     conditions:
       - "#approved-reviews-by>=1"
-      - "status-success=ci/circleci: lint"
-      - "status-success=ci/circleci: test213"
-      - "status-success=ci/circleci: test3"
+      - "check-success=ci/circleci: lint"
+      - "check-success=ci/circleci: test213"
+      - "check-success=ci/circleci: test3"
     actions:
       merge:
         method: merge
